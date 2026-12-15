@@ -1,0 +1,117 @@
+.cookie-regular {
+  font-family: "Cookie", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+    font-family: Sans-Serif, Arial;
+    font-stretch: ultra-condensed;
+    background-image: url('https://i.imgur.com/VErLiCA.png');
+    background-position: center;
+}
+h1 {
+    font-family: Cookie;
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: white;
+}
+h2, h3 {
+    color:white;
+    margin: 5px 20px;
+}
+p {
+    margin-left: 10px;
+}
+.centro {
+    text-align: center;
+}
+header {
+    width: 70%;
+    height: 100px;
+    margin: auto;
+    background-image: url('https://i.imgur.com/IrgKCrB.jpeg');
+    background-size: cover;
+    background-position: center;
+    border: 2px solid black;
+}
+nav {
+    width: 85%;
+    margin: auto;
+    display:flex;
+}
+nav a{
+    border: 2px solid #bd8fa6;
+    margin: 3px 3px;
+    width: 100%;
+    background-color:#e3b8cd;
+    color:white;
+    padding:10px 10px;
+    text-decoration:none;
+    text-align:center;
+}
+nav a:hover{
+    background-color:#bd8fa6;
+    flex-wrap:wrap;
+}
+.seleccionado{
+    background-color:#bd8fa6;
+}
+section {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    border-radius: 10px;
+    border:2px dotted black;
+    background:linear-gradient(to bottom, lightgrey, white);
+    justify-content: center;
+}
+.mapa {
+    display: flex;
+    margin: 10px;
+}
+.foto1 {
+    height: 200px;
+    margin-left: 50px;
+    margin-bottom: 10px;
+}
+.foto2 {
+    height: 270px;
+    margin-left: 290px;
+    margin-top: 15px;
+}
+.fotos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.fotos img {
+    width: 200px;
+    height: 200px;
+    margin-top: 8px;
+    margin-left: 10px;
+}
+img {
+    border: 2px solid White;
+    border-radius: 10px;
+}
+footer {
+    width: 20%;
+    height: 100%;
+    background-color: #e3b8cd;
+    border: 2px solid #bd8fa6;
+    text-align: center;
+    color: white;
+    margin: 2px auto;
+}
+footer img{
+    width: 30px;
+    height: 30px;
+    border: 0px;
+    margin-top: 10px;
+}
+.pie {
+    color: black;
+    font-size: 13px;
+}
